@@ -14,6 +14,14 @@ This project was developed as a personal portfolio project to practice backend d
 - **Delivery Status:** Mark deliveries as completed and automatically update the pending route.
 - **Demo Data:** Includes sample deliveries to explore the application without entering real customer information.
 
+## Screenshots
+
+### Delivery Route Map
+![Delivery Route Map](screenshots/mapa.png)
+
+### Delivery Management
+![Delivery Management](screenshots/entregas.png)
+
 ## Technologies Used
 
 **Backend**
